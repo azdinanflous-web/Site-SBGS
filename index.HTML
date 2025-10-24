@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plateforme Feedback - Stagiaires Coca</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #0b1220, #192132);
+      color: #f2f2f2;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #f44336;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    main {
+      max-width: 700px;
+      margin: 30px auto;
+      background-color: rgba(255, 255, 255, 0.05);
+      border-radius: 10px;
+      padding: 20px 30px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    }
+
+    h2 {
+      text-align: center;
+      color: #ff9800;
+    }
+
+    p {
+      text-align: center;
+      color: #ccc;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    label {
+      font-weight: bold;
+      color: #ffcc80;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border-radius: 6px;
+      border: none;
+      background-color: #222;
+      color: white;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .checkbox {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      color: #ddd;
+    }
+
+    button {
+      background-color: #f44336;
+      color: white;
+      border: none;
+      padding: 10px 0;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #e53935;
+    }
+
+    section.feedbacks {
+      margin-top: 40px;
+      background-color: rgba(255,255,255,0.03);
+      padding: 15px 20px;
+      border-radius: 8px;
+    }
+
+    .feedback {
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      padding: 10px 0;
+    }
+
+    .feedback:last-child {
+      border-bottom: none;
+    }
+
+    .feedback strong {
+      color: #ff9800;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #aaa;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Plateforme Feedback – Stagiaires Coca-Cola</h1>
+  </header>
+
+  <main>
+    <h2>Bienvenue 👋</h2>
+    <p>Ce site permet aux stagiaires de partager leurs avis et suggestions pour améliorer l'expérience du stage.</p>
+
+    <form>
+      <label for="nom">Nom (optionnel)</label>
+      <input type="text" id="nom" placeholder="Votre nom">
+
+      <label for="email">Email (optionnel)</label>
+      <input type="email" id="email" placeholder="Votre adresse e-mail">
+
+      <label for="message">Votre message</label>
+      <textarea id="message" placeholder="Écrivez ici votre avis ou suggestion..."></textarea>
+
+      <div class="checkbox">
+        <input type="checkbox" id="anonyme">
+        <label for="anonyme">Envoyer anonymement</label>
+      </div>
+
+      <button type="submit">Envoyer</button>
+    </form>
+
+    <section class="feedbacks">
+      <h2>Derniers Feedbacks</h2>
+      <div class="feedback">
+        <strong>Anonyme</strong><br>
+        Très bonne expérience de stage, j’ai beaucoup appris !
+      </div>
+      <div class="feedback">
+        <strong>Fatima</strong><br>
+        L’ambiance de travail était excellente, merci à toute l’équipe Coca-Cola !
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Plateforme Feedback – Prototype HTML/CSS uniquement.
+  </footer>
+</body>
+</html>
